@@ -1,0 +1,2 @@
+^C:\USERS\USER\SOURCE\REPOS\LBYARCH\LBYARCH\ASMFUNC.ASM
+"C:\Program Files (x86)\SASM\NASM\nasm.exe" -f win64 asmfunc.asm

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="LBYARCH/LBYARCH.vcxproj" Id="a4254126-d73e-4744-8f67-9832ed6619cb" />
+</Solution>
